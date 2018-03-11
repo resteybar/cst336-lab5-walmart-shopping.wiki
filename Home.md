@@ -14,4 +14,4 @@ Adding an Item
 
 Cart
 
-https://github.com/resteybar/cst336-lab5-walmart-shopping/blob/master/labImages/cart.png
+![](https://github.com/resteybar/cst336-lab5-walmart-shopping/blob/master/labImages/cart.png)
