@@ -1,4 +1,4 @@
-Utilized the Walmart Open API to provide search results of a specific item and adding onto the cart.
+Utilized the Walmart Open API to provide search results of a specific item and adding onto the cart for Lab 5, for CST-336: Internet Programming.
 
 Start
 
